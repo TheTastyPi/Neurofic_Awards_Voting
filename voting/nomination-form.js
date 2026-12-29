@@ -1,4 +1,4 @@
-const year = "2025";
+const year = "2026";
 const form = document.getElementById("awardForm");
 
 const worksReadCat = [
@@ -14,8 +14,8 @@ var inputs = {};
 var votes = {
     "Works Read": worksReadCat[0]
 };
-const startDate = new Date("2025-12-01T14:00Z");
-const endDate = new Date("2025-12-10T14:00Z");
+const startDate = new Date("2027-01-01T14:00Z");
+const endDate = new Date("2026-01-10T14:00Z");
 
 function addWorksReadQ() {
     let worksReadQ = document.createElement("div");

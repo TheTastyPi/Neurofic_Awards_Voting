@@ -1,4 +1,4 @@
-const url = "https://script.google.com/macros/s/AKfycbyanF1DXAMYIP7MQc6gGhjh7bCjrFGxnNvWysrHb7hr4qRjmDEFgBwLFTPrQ6fPHMgh/exec";
+const url = "https://script.google.com/macros/s/AKfycbyjP1HiaDlPrUjDPG7NSBk1vEYotEe_z1VsbDyB5q1-aKOQoZVNpZpPkVmD3BFhsfbk/exec";
 
 function urlEncode(data) {
   return Object.keys(data).map(function(k) {

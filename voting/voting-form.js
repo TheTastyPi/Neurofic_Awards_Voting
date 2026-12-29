@@ -1,4 +1,4 @@
-const year = "2025";
+const year = "2026";
 const form = document.getElementById("awardForm");
 var optElems = {};
 var votes = {};
